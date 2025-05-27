@@ -499,10 +499,12 @@ a:hover {
 /*# sourceMappingURL=main.dcb663bd.css.map*/
 
 .signature-img {
-  width: 50vw;
+  width: 35vw;
   /* height: 100vh; */
 }
-
+.dp {
+  height: 12rem;
+}
 .signature p {
   font-size: 2rem;
   margin-top: 1.5rem;
