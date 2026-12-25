@@ -42,6 +42,4 @@
 <img src="assets/h-contact.svg" alt="Contact" width="100%">
 <a href="mailto:mr.akashbijwe@gmail.com"><img src="assets/contact.svg" alt="Have an AI idea or an automation bottleneck? Email mr.akashbijwe@gmail.com" width="100%"></a>
 
-<sub>Built with SVG and plain Markdown. Source of the visuals lives in <code>assets/</code>.</sub>
-
 </div>
