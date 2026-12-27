@@ -71,3 +71,52 @@
 #card-contact .elementor-inner-section:last-child{margin-bottom:30px}
 #card-contact .elementor-inner-section>.elementor-container{margin:0 -8px;width:calc(100% + 16px)}
 #card-contact .elementor-inner-column>.elementor-widget-wrap{padding:0 8px}
+
+/* ---------- mobile only (desktop untouched) ---------- */
+@media (max-width:680px){
+  /* header scrolls with the page instead of staying fixed, no inner scrollbar */
+  .header,.header.fixed{position:static!important;float:none;width:auto;margin:16px 0 16px;left:auto;right:auto;top:0;padding-top:0}
+  .header .profile,.header .top-menu{border-radius:24px}
+  .header{overflow:hidden;border-radius:24px}
+  .container,.h-m-enabled .container{padding:0 14px 14px}
+  .card-started,.card-started .profile,.layout-rounded-style .card-started,.layout-rounded-style .card-started .profile,.card-inner,.layout-rounded-style .card-inner{border-radius:28px!important}
+  .layout-rounded-style.layout-minimal-style .card-started,.layout-rounded-style.layout-minimal-style .card-started .profile,.layout-rounded-style .container .card-started .profile{border-radius:28px!important}
+  .card-started{margin-bottom:14px}
+  .card-inner{margin:14px 0}
+  .custom-footer{margin:0 14px 14px;border-radius:28px;overflow:hidden}
+  .header .profile{display:none}
+  .header .top-menu ul.menu{overflow:hidden}
+  .header .top-menu ul li,.header .top-menu.menu-minimal ul li{min-width:0;flex:1 1 0}
+  .header .top-menu ul li a{padding:7px 0}
+
+  /* first section */
+  .card-inner .card-wrap{padding:34px 24px}
+  #card-home .ar-h-subtitle{margin-bottom:6px}
+  #card-home .ar-h-title{margin-bottom:18px}
+  #card-home .ar-text{margin-bottom:34px}
+  #card-home .elementor-column{margin-bottom:14px}
+
+  /* technologies: two tiles per row, even spacing */
+  #card-skills .elementor-inner-section>.elementor-container{flex-wrap:nowrap}
+  #card-skills .elementor-inner-column.elementor-col-50{width:50%}
+  #card-skills .elementor-inner-section{margin-bottom:0}
+  #card-skills .elementor-inner-column>.elementor-widget-wrap{padding:6px}
+  #card-skills .ar-skill-top{flex-direction:column;align-items:flex-start;gap:10px}
+  #card-skills .ar-skill-item{padding:16px 14px}
+  #card-skills .ar-skill-img{margin:0;width:auto;height:auto}
+  #card-skills .ar-skill-label{margin:0}
+  #card-skills .elementor-top-section+.elementor-top-section{margin-top:16px}
+  #card-skills .skills-list ul li{margin-bottom:6px}
+  #card-skills .elementor-top-column.elementor-col-50{margin-bottom:26px}
+  #card-skills .elementor-top-section{margin-bottom:10px}
+
+  /* profile photo: show the whole picture, not a crop */
+  .card-started .profile .slide{top:30px;height:50%}
+  .card-started .profile .slide .slide-img{object-fit:contain;object-position:center bottom}
+
+  /* contact cards: breathing room below */
+  #card-contact .elementor-inner-section{margin-bottom:16px}
+  #card-contact{margin-bottom:36px}
+  #card-contact .card-wrap{padding-bottom:70px}
+  #card-contact .elementor-inner-section:last-child{margin-bottom:24px}
+}

@@ -61,13 +61,6 @@
     });
   }
 
-  /* mobile: pin the header after the first scroll, as the template does */
-  window.addEventListener('scroll', function () {
-    var h = document.querySelector('.header');
-    if (!h || window.innerWidth > 560) return;
-    h.classList.toggle('fixed', window.pageYOffset > 46);
-  }, { passive: true });
-
   /* hero rotating words */
   var words = document.querySelectorAll('.ar-words-wrapper .ar-word');
   if (words.length > 1) {
