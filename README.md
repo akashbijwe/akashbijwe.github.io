@@ -1,82 +1,58 @@
 <div align="center">
 
-<img src="media/dp.png" alt="Akash Bijwe" width="140" />
+<img src="assets/readme/hero.svg" width="860" alt="Akash Bijwe, Full Stack Developer and AI Automation Specialist with 12 years of experience">
 
-# Akash Bijwe
-
-**Full Stack Developer · AI Automation Specialist**
-
-12 years of experience · Pune, India
-
-[Website](https://akashbijwe.github.io/) · [GitHub](https://github.com/akashbijwe) · [LinkedIn](https://linkedin.com/in/akashbijwe) · [Medium](https://akashbijwe.medium.com/) · [CodePen](https://codepen.io/akashbijwe/) · [X](https://x.com/bijweakash)
+<a href="https://akashbijwe.github.io/"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://github.com/akashbijwe"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/akashbijwe"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://akashbijwe.medium.com/"><b>Medium</b></a> &nbsp;·&nbsp; <a href="https://codepen.io/akashbijwe/"><b>CodePen</b></a> &nbsp;·&nbsp; <a href="https://x.com/bijweakash"><b>X</b></a> &nbsp;·&nbsp; <a href="mailto:akashbijwe11@gmail.com"><b>Email</b></a>
 
 </div>
 
----
+&nbsp;
 
-## Hello, I'm Akash Bijwe
+<img src="assets/readme/h-skills.svg" width="860" alt="Technologies">
 
-Full stack developer building web and mobile products with React, Next.js, Node.js and MongoDB, and AI agents and automation with Claude Code. Domains: finance, procurement, travel, hospitality and eCommerce.
+<img src="assets/readme/skills.svg" width="860" alt="Frontend, AI and automation, backend and cloud, DevOps skills">
 
-| 12+ | 5 | 47 |
-| :---: | :---: | :---: |
-| Years of experience | Industry domains | Public GitHub repos |
+&nbsp;
 
-## Technologies
+<img src="assets/readme/h-services.svg" width="860" alt="What I Do">
 
-| Area | Stack |
-| --- | --- |
-| **Frontend** | React, Next.js, React Native, Angular, TypeScript, JavaScript, HTML / SCSS, Material UI |
-| **AI & Automation** | Claude Code, AI Agents, AI Schedulers, Workflow Automation |
-| **Backend** | Node.js, Express, MongoDB, PWA / AMP |
-| **Cloud & DevOps** | AWS, Google Cloud, Vercel, Heroku, Docker, Kubernetes |
+<table>
+<tr><td><img src="assets/readme/service-0.svg" width="420" alt="Web & Mobile"></td><td><img src="assets/readme/service-1.svg" width="420" alt="AI Automation"></td></tr>
+<tr><td><img src="assets/readme/service-2.svg" width="420" alt="Frontend Architecture"></td><td><img src="assets/readme/service-3.svg" width="420" alt="Technical Leadership"></td></tr>
+</table>
 
-## What I Do
+&nbsp;
 
-- **Web & Mobile, Product Engineering:** end-to-end products with React, Next.js, React Native and Node.js.
-- **AI Automation, Agents & Workflows:** AI agents, schedulers and workflow automation built with Claude Code.
-- **Frontend Architecture:** scalable TypeScript, Angular and React codebases, PWA and AMP.
-- **Technical Leadership:** prototyping with product teams, mentoring developers and reviewing code.
+<img src="assets/readme/h-community.svg" width="860" alt="Open Source and Sharing">
 
-## Open Source & Community
+<table>
+<tr><td><a href="https://www.linkedin.com/company/tricky-js"><img src="assets/readme/community-0.svg" width="420" alt="Tricky.js"></a></td><td><a href="https://chromewebstore.google.com/detail/code-formatter/njpgcnaadikbannefjibknjopmogeidm"><img src="assets/readme/community-1.svg" width="420" alt="Code Formatter"></a></td></tr>
+<tr><td><a href="https://akashbijwe.medium.com/"><img src="assets/readme/community-2.svg" width="420" alt="Articles on Medium"></a></td><td><a href="https://github.com/akashbijwe"><img src="assets/readme/community-3.svg" width="420" alt="Open Source on GitHub"></a></td></tr>
+</table>
 
-- [**Tricky.js**](https://www.linkedin.com/company/tricky-js): a LinkedIn community I founded to empower JavaScript developers.
-- [**Code Formatter**](https://chromewebstore.google.com/detail/code-formatter/njpgcnaadikbannefjibknjopmogeidm): a free Chrome extension that simplifies code formatting.
-- [**Articles on Medium**](https://akashbijwe.medium.com/): tutorials on React, Angular, deployments and JavaScript interview preparation.
-- [**GitHub**](https://github.com/akashbijwe): contributing to projects that improve developer productivity and collaboration.
+&nbsp;
 
-## Projects
+<img src="assets/readme/h-projects.svg" width="860" alt="Projects">
 
-| Project | Description |
-| --- | --- |
-| [Angular 4 Examples](https://github.com/akashbijwe/angular4-services) | Services, parent-child communication, routing and HttpClient demos |
-| [Progressive Web App](https://github.com/akashbijwe/pwa) | An offline-ready progressive web app demo |
-| [Budget Manager](https://github.com/akashbijwe/budgetManager-chrome-extension) | A budget manager built as a Chrome extension |
-| [Node.js Apps](https://github.com/akashbijwe/NodeJS-Book-Store) | Book store, blog and simple website apps with Node.js and Express |
-| [CSS Art](https://github.com/akashbijwe/owl-css) | Owl, travel, India Gate, cable and more, drawn in pure CSS |
-| [Minesweeper](https://github.com/akashbijwe/minesweeper) | The classic Minesweeper game in JavaScript |
+<table>
+<tr><td><a href="https://github.com/akashbijwe/angular4-services"><img src="assets/readme/project-0.svg" width="280" alt="Angular 4 Examples"></a></td><td><a href="https://github.com/akashbijwe/pwa"><img src="assets/readme/project-1.svg" width="280" alt="Progressive Web App"></a></td><td><a href="https://github.com/akashbijwe/budgetManager-chrome-extension"><img src="assets/readme/project-2.svg" width="280" alt="Budget Manager"></a></td></tr>
+<tr><td><a href="https://github.com/akashbijwe/NodeJS-Book-Store"><img src="assets/readme/project-3.svg" width="280" alt="Node.js Apps"></a></td><td><a href="https://github.com/akashbijwe/owl-css"><img src="assets/readme/project-4.svg" width="280" alt="CSS Art"></a></td><td><a href="https://github.com/akashbijwe/minesweeper"><img src="assets/readme/project-5.svg" width="280" alt="Minesweeper"></a></td></tr>
+</table>
 
-## Experience
+&nbsp;
 
-| Period | Role | Focus |
-| --- | --- | --- |
-| Sept 2020 - Present | **Technical Lead** | TypeScript, Angular, React, Gatsby, Node.js |
-| Jun 2019 - Sept 2020 | **Sr. Software Engineer** | Prototyping and mentoring |
-| Feb 2017 - Jun 2019 | **UI Developer** | Usability and design collaboration |
-| Sept 2015 - Feb 2017 | **UI Developer** | HTML5, CSS3, JavaScript |
-| Aug 2014 - Sept 2015 | **UI Developer (Intern)** | Product UI |
+<img src="assets/readme/h-resume.svg" width="860" alt="Work Experience and Education">
 
-## Get in Touch
+<img src="assets/readme/resume.svg" width="860" alt="Resume timeline: Technical Lead 2020 to present, Sr. Software Engineer, UI Developer, UI Developer intern">
 
-- Email: akashbijwe11@gmail.com
-- Location: Pune, India
-- GitHub: [@akashbijwe](https://github.com/akashbijwe)
-- LinkedIn: [@akashbijwe](https://linkedin.com/in/akashbijwe)
+&nbsp;
 
----
+<img src="assets/readme/h-contact.svg" width="860" alt="Get in touch">
 
-## About this site
+<a href="mailto:akashbijwe11@gmail.com"><img src="assets/readme/contact.svg" width="860" alt="Contact: akashbijwe11@gmail.com, Pune India, GitHub and LinkedIn @akashbijwe"></a>
 
-A static, dependency-free portfolio served by GitHub Pages: a dark theme with a green accent, inline critical CSS, subset icon fonts and deferred scripts for fast loads.
+<div align="center">
 
-&copy; 2026 Akash Bijwe. All rights reserved.
+<img src="assets/readme/footer.svg" width="860" alt="Copyright 2026 Akash Bijwe">
+
+</div>
