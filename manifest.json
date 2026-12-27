@@ -1,15 +1,12 @@
 {
   "short_name": "Akash Bijwe",
-  "name": "Akash - Full Stack Developer",
+  "name": "Akash Bijwe - Full Stack Developer",
   "icons": [
-    {
-      "src": "favicon.png",
-      "type": "image/png",
-      "sizes": "192x192"
-    }
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "favicon-fullsize.png", "type": "image/png", "sizes": "512x512" }
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#12171b",
+  "background_color": "#12171b"
 }

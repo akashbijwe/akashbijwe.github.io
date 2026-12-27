@@ -1,0 +1,73 @@
+@font-face{font-family:'Poppins';font-style:normal;font-weight:300;font-display:swap;src:url(../fonts/poppins-300.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/poppins-400.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/poppins-500.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/poppins-600.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/poppins-700.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:200 800;font-display:swap;src:url(../fonts/plus-jakarta-sans.woff2) format('woff2')}
+@font-face{font-family:'Font Awesome 5 Free';font-style:normal;font-weight:900;font-display:swap;src:url(../fonts/fa-solid-900.woff2) format('woff2')}
+@font-face{font-family:'Font Awesome 5 Brands';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/fa-brands-400.woff2) format('woff2')}
+
+#code-bg{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.ar-skill-img span,.ar-serv-icon span{display:inline-flex;align-items:center;justify-content:center;width:100%;height:100%;font-size:26px;color:#78cc6d}
+
+.card-started .profile.no-photo .title.title-pos-bottom+.subtitle{top:22px;height:auto;line-height:26px;margin-bottom:20px}
+.card-started .profile .subtitle p{margin:0}
+
+@media (min-width:1121px){
+.container>.header,.container>.card-started{position:sticky;top:14px}
+}
+
+.page_wrap{overflow:clip}
+.container>.header{top:15px}
+.tech-ic{width:32px;height:32px;display:block}
+.ar-skill-img{display:flex;align-items:center;justify-content:center}
+.skills-list .name span{display:inline-flex;align-items:center;gap:10px}
+.skills-list .name .tech-ic{width:18px;height:18px;flex:none}
+.skills-list .name .tech-fa{font-size:18px;line-height:18px;color:#ff9900}
+.ar-resume-carousel .swiper-container,.ar-resume-carousel .swiper-slide{cursor:grab}
+.ar-resume-carousel .swiper-container:active,.ar-resume-carousel .swiper-slide:active{cursor:grabbing}
+.skills-list.list ul li .name:before{display:none}
+
+/* social icons: keep all six on one row */
+.card-started .profile .social{display:flex;flex-wrap:nowrap;justify-content:center;gap:8px}
+.card-started .profile .social a{margin:0;flex:none;width:38px;height:38px;line-height:36px;transition:transform .25s ease,background-color .25s ease,border-color .25s ease}
+
+/* contact icons + cloud list in two columns */
+.ar-icon>span{display:inline-flex;align-items:center;justify-content:center;width:35px;font-size:30px;color:#78cc6d;margin-right:10px}
+.cloud-list ul{display:grid;grid-template-columns:1fr 1fr;column-gap:30px}
+@media (max-width:680px){.cloud-list ul{grid-template-columns:1fr}}
+
+/* hover interactions */
+.box-item{transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.styled-gradient-border:hover .box-item{transform:translateY(-5px);box-shadow:0 14px 30px rgba(0,0,0,.35),0 0 0 1px rgba(120,204,109,.35)}
+.ar-skill-img svg,.ar-serv-icon span,.ar-skill-img span{transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.styled-gradient-border:hover .ar-skill-img svg,.styled-gradient-border:hover .ar-serv-icon span{transform:scale(1.18) rotate(-6deg)}
+.skills-list.list ul li{transition:transform .25s ease}
+.skills-list.list ul li:hover{transform:translateX(6px)}
+.skills-list .name .tech-ic{transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.skills-list ul li:hover .name .tech-ic{transform:scale(1.3)}
+.card-started .profile .social a:hover{transform:translateY(-4px) scale(1.08)}
+.header .top-menu ul li a .icon{transition:transform .3s cubic-bezier(.34,1.56,.64,1),color .3s ease}
+.header .top-menu ul li:hover a .icon{transform:scale(1.25)}
+.card-started .profile .slide{overflow:hidden}
+.card-started .profile .slide .slide-img{transition:transform .6s ease}
+.card-started .profile:hover .slide .slide-img{transform:scale(1.06)}
+.ar-stats .num{transition:transform .3s ease,color .3s ease}
+.ar-stats:hover .num{transform:translateY(-3px);color:#78cc6d}
+.ar-hero .bord{transition:transform .3s ease}
+.ar-hero .bord:hover{transform:rotate(-2deg) scale(1.04)}
+.ar-serv-lnk i{transition:transform .25s ease}
+.ar-serv-lnk:hover i{transform:translateX(5px)}
+
+/* reveal on scroll (class added by js/main.js) */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
+.reveal.in-view{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+
+/* contact: space under the heading, emails/handles keep their case */
+#card-contact .ar-sec-head{margin-bottom:30px}
+#card-contact .ar-info-two .ar-value,#card-contact .ar-info-two .ar-value a{text-transform:none}
+#card-contact .elementor-inner-section{margin-bottom:15px}
+#card-contact .elementor-inner-section:last-child{margin-bottom:30px}
+#card-contact .elementor-inner-section>.elementor-container{margin:0 -8px;width:calc(100% + 16px)}
+#card-contact .elementor-inner-column>.elementor-widget-wrap{padding:0 8px}
