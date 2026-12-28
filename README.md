@@ -1,61 +1,45 @@
 <div align="center">
 
-<a href="https://akashbijwe.github.io/"><img src="assets/readme/hero.svg" width="860" alt="Akash Bijwe, Full Stack Developer and AI Automation Specialist with 12 years of experience"></a>
+<a href="https://akashbijwe.github.io"><img src="assets/hero.svg" alt="Akash Bijwe: AI Automation Engineer and AI Strategist. 12+ years of experience." width="100%"></a>
 
-<a href="https://github.com/akashbijwe"><img src="assets/readme/social-0.svg" width="111" height="44" alt="GitHub"></a> &nbsp; <a href="https://linkedin.com/in/akashbijwe"><img src="assets/readme/social-1.svg" width="126" height="44" alt="LinkedIn"></a> &nbsp; <a href="https://akashbijwe.medium.com/"><img src="assets/readme/social-2.svg" width="111" height="44" alt="Medium"></a> &nbsp; <a href="https://codepen.io/akashbijwe/"><img src="assets/readme/social-3.svg" width="119" height="44" alt="CodePen"></a> &nbsp; <a href="https://x.com/bijweakash"><img src="assets/readme/social-4.svg" width="149" height="44" alt="X / Twitter"></a> &nbsp; <a href="https://g.dev/akashbijwe"><img src="assets/readme/social-5.svg" width="142" height="44" alt="Google Dev"></a>
+<br>
 
-</div>
+<a href="https://akashbijwe.github.io"><img src="assets/b-portfolio.svg" alt="Portfolio" height="40"></a>
+<a href="https://www.linkedin.com/in/akashbijwe/"><img src="assets/b-linkedin.svg" alt="LinkedIn" height="40"></a>
+<a href="https://x.com/bijweakash"><img src="assets/b-x.svg" alt="X" height="40"></a>
+<a href="https://akashbijwe.medium.com/"><img src="assets/b-medium.svg" alt="Medium" height="40"></a>
+<a href="https://codepen.io/akashbijwe/"><img src="assets/b-codepen.svg" alt="CodePen" height="40"></a>
+<a href="mailto:akashbijwe11@gmail.com"><img src="assets/b-mail.svg" alt="Email" height="40"></a>
 
-&nbsp;
 
-<a href="https://akashbijwe.github.io/"><img src="assets/readme/h-skills.svg" width="860" alt="Technologies"></a>
+<img src="assets/h-about.svg" alt="About" width="100%">
+<img src="assets/about.svg" alt="About Akash: 12+ years in software, now focused on AI automation and strategy." width="100%">
 
-<a href="https://akashbijwe.github.io/"><img src="assets/readme/skills.svg" width="860" alt="Skills"></a>
 
-&nbsp;
+<img src="assets/h-services.svg" alt="What I do" width="100%">
+<img src="assets/services.svg" alt="LLM Apps and Agents, AI Automation, AI Strategy, Full Stack Engineering" width="100%">
 
-<a href="https://akashbijwe.github.io/"><img src="assets/readme/h-services.svg" width="860" alt="What I Do"></a>
 
-<table>
-<tr><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/service-0.svg" width="420" alt="Web & Mobile"></a></td><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/service-1.svg" width="420" alt="AI Automation"></a></td></tr>
-<tr><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/service-2.svg" width="420" alt="Frontend Architecture"></a></td><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/service-3.svg" width="420" alt="Technical Leadership"></a></td></tr>
-</table>
+<img src="assets/h-stack.svg" alt="Tech stack" width="100%">
+<img src="assets/stack.svg" alt="AI and automation, cloud and deployment (Google Cloud, AWS, Vercel, Firebase), frontend and mobile, backend and data" width="100%">
 
-&nbsp;
 
-<a href="https://akashbijwe.github.io/"><img src="assets/readme/h-community.svg" width="860" alt="Open Source and Sharing"></a>
+<img src="assets/h-projects.svg" alt="Projects" width="100%">
 
-<table>
-<tr><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/community-0.svg" width="420" alt="Tricky.js"></a></td><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/community-1.svg" width="420" alt="Code Formatter"></a></td></tr>
-<tr><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/community-2.svg" width="420" alt="Articles on Medium"></a></td><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/community-3.svg" width="420" alt="Open Source on GitHub"></a></td></tr>
-</table>
+<a href="https://chromewebstore.google.com/detail/code-formatter/njpgcnaadikbannefjibknjopmogeidm"><img src="assets/p-formatter.svg" alt="Code Formatter, a free Chrome extension" width="32%"></a>
+<a href="https://www.linkedin.com/company/tricky-js"><img src="assets/p-trickyjs.svg" alt="Tricky.js, a LinkedIn community for JavaScript developers" width="32%"></a>
+<a href="mailto:akashbijwe11@gmail.com"><img src="assets/p-automation.svg" alt="AI Automations" width="32%"></a>
 
-&nbsp;
 
-<a href="https://akashbijwe.github.io/"><img src="assets/readme/h-projects.svg" width="860" alt="Projects"></a>
+<img src="assets/h-writing.svg" alt="Writing" width="100%">
 
-<table>
-<tr><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/project-0.svg" width="280" alt="Angular 4 Examples"></a></td><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/project-1.svg" width="280" alt="Progressive Web App"></a></td><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/project-2.svg" width="280" alt="Budget Manager"></a></td></tr>
-<tr><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/project-3.svg" width="280" alt="Node.js Apps"></a></td><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/project-4.svg" width="280" alt="CSS Art"></a></td><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/project-5.svg" width="280" alt="Minesweeper"></a></td></tr>
-</table>
+<a href="https://akashbijwe.medium.com/deploy-react-app-for-free-1a6932f0bfdf"><img src="assets/w-react.svg" alt="Deploy React app for free" width="49%"></a>
+<a href="https://akashbijwe.medium.com/custom-domain-for-your-github-pages-fc4612dd3003"><img src="assets/w-domain.svg" alt="Custom domain for GitHub Pages" width="49%"></a>
+<a href="https://akashbijwe.medium.com/javascript-interview-logical-questions-very-easy-9a84023c0667"><img src="assets/w-js.svg" alt="JavaScript interview logical questions" width="49%"></a>
+<a href="https://akashbijwe.medium.com/deploy-angular-app-to-firebase-hosting-91b5c34e85f8"><img src="assets/w-angular.svg" alt="Deploy Angular app to Firebase Hosting" width="49%"></a>
 
-&nbsp;
 
-<a href="https://akashbijwe.github.io/"><img src="assets/readme/h-resume.svg" width="860" alt="Work Experience and Education"></a>
-
-<a href="https://akashbijwe.github.io/"><img src="assets/readme/resume.svg" width="860" alt="Resume timeline"></a>
-
-&nbsp;
-
-<a href="https://akashbijwe.github.io/"><img src="assets/readme/h-contact.svg" width="860" alt="Get in touch"></a>
-
-<table>
-<tr><td><a href="mailto:akashbijwe11@gmail.com"><img src="assets/readme/contact-0.svg" width="420" alt="Email"></a></td><td><a href="https://akashbijwe.github.io/"><img src="assets/readme/contact-1.svg" width="420" alt="Location"></a></td></tr>
-<tr><td><a href="https://github.com/akashbijwe"><img src="assets/readme/contact-2.svg" width="420" alt="GitHub"></a></td><td><a href="https://linkedin.com/in/akashbijwe"><img src="assets/readme/contact-3.svg" width="420" alt="LinkedIn"></a></td></tr>
-</table>
-
-<div align="center">
-
-<a href="https://akashbijwe.github.io/"><img src="assets/readme/footer.svg" width="860" alt="Copyright 2026 Akash Bijwe"></a>
+<img src="assets/h-contact.svg" alt="Contact" width="100%">
+<a href="mailto:akashbijwe11@gmail.com"><img src="assets/contact.svg" alt="Have an AI idea or an automation bottleneck? Email akashbijwe11@gmail.com" width="100%"></a>
 
 </div>
