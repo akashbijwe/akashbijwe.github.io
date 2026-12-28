@@ -503,7 +503,12 @@ a:hover {
   /* height: 100vh; */
 }
 .dp {
+  width: 12rem;
   height: 12rem;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
 }
 .signature p {
   font-size: 2rem;
